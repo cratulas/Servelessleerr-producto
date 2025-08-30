@@ -1,6 +1,6 @@
 {
   "azureFunctions.javaBuildTool": "maven",
-  "azureFunctions.deploySubpath": "target/azure-functions/leer-producto-1756564900176",
+  "azureFunctions.deploySubpath": "target/azure-functions/leer-producto-local",
   "azureFunctions.projectLanguage": "Java",
   "azureFunctions.projectRuntime": "~4",
   "debug.internalConsoleOptions": "neverOpen",

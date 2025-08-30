@@ -7,10 +7,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import java.sql.*;
 import java.util.*;
 
-/** 
- * GET /api/productos/leer            -> lista todos
- * GET /api/productos/leer/{id}       -> uno por ID
- */
+
 public class LeerProductoFunctions {
 
     private static final ObjectMapper MAPPER = new ObjectMapper();
@@ -26,7 +23,6 @@ public class LeerProductoFunctions {
         }
     }
 
-    /** Lista todos */
     @FunctionName("listarProductos")
     public HttpResponseMessage listar(
             @HttpTrigger(
@@ -58,7 +54,6 @@ public class LeerProductoFunctions {
         }
     }
 
-    /** Obtiene uno por ID */
     @FunctionName("leerProducto")
     public HttpResponseMessage leerPorId(
             @HttpTrigger(
@@ -102,10 +97,9 @@ public class LeerProductoFunctions {
         }
     }
 
-    /* ---------- Helpers comunes ---------- */
 
     private static Connection openConn() throws Exception {
-        // Wallet
+
         String tnsAdmin = System.getenv("TNS_ADMIN");
         if (tnsAdmin != null && !tnsAdmin.isBlank()) {
             System.setProperty("oracle.net.tns_admin", tnsAdmin);
